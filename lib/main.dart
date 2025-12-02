@@ -11,6 +11,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      theme: ThemeData(
+        dividerColor: Colors.teal,
+      ),
       debugShowCheckedModeBanner: false,
       title: "NotesApp",
       home: HomePage(),
